@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>gslides Documentation</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 48px 24px;
+        font-family: Arial, sans-serif;
+        background: #0f172a;
+        color: #e2e8f0;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: 28px;
+      }
+      .intro {
+        font-size: 16px;
+        color: #e2e8f0;
+      }
+      p {
+        margin: 0 0 16px;
+        color: #cbd5f5;
+      }
+      ul {
+        margin: 12px 0 0;
+        padding-left: 18px;
+      }
+      a {
+        color: #93c5fd;
+      }
+      .section {
+        margin-top: 28px;
+      }
+      .muted {
+        color: #94a3b8;
+        font-size: 14px;
+        margin: 6px 0 0;
+      }
+      .code {
+        background: #0b1220;
+        border: 1px solid #1e293b;
+        border-radius: 10px;
+        padding: 16px;
+        white-space: pre-wrap;
+        word-break: break-word;
+        font-size: 13px;
+        line-height: 1.5;
+        color: #e2e8f0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>module/gslides - V8 module</h1>
+      <p class="intro">Create, copy, and export Google Slides decks from your workflows with a small, focused helper. It keeps the surface area minimal so you can plug it into automations without a lot of setup.</p>
+      <p class="muted">Learn more at <a href="https://instago.ai" target="_blank" rel="noopener">https://instago.ai</a>.</p>
+      <div class="section">
+        <h2>Technical reference</h2>
+        <h1>module/gslides - V8 module</h1>
+<p>Create, copy, and export Google Slides decks from your workflows with a small, focused helper. It keeps the surface area minimal so you can plug it into automations without a lot of setup.</p>
+<p>Learn more about Instago at https://instago.ai.</p>
+<h2>Technical reference</h2>
+<h3>Exports</h3>
+<ul>
+<li><code>info({ presentationId, scope? })</code></li>
+<li><code>create({ title, scope? })</code></li>
+<li><code>copy({ presentationId, title?, driveScope? })</code></li>
+<li><code>exportSlides({ presentationId, format, outPath, driveScope? })</code></li>
+</ul>
+<h3>Usage</h3>
+<pre class="code"><code>
+const gauth = require(&#x27;gauth@latest&#x27;);
+const gslides = require(&#x27;gslides@latest&#x27;);
+</code></pre>
+<h3>Configuration</h3>
+<ul>
+<li>No module-specific env keys.</li>
+<li>OAuth is handled by <code>gauth@latest</code>; pass <code>scope</code>/<code>driveScope</code> to individual calls as needed.</li>
+</ul>
+<h3>Examples</h3>
+<pre class="code"><code>
+const gauth = require(&#x27;gauth@latest&#x27;);
+const gslides = require(&#x27;gslides@latest&#x27;);
+
+// Configure gauth as needed for your environment.
+gauth.configure({
+  clientId,
+  clientSecret,
+  refreshToken
+});
+
+await gslides.info({ presentationId: &#x27;presentation-id&#x27; });
+await gslides.create({ title: &#x27;My Deck&#x27; });
+await gslides.copy({ presentationId: &#x27;presentation-id&#x27;, title: &#x27;My Deck Copy&#x27; });
+await gslides.exportSlides({
+  presentationId: &#x27;presentation-id&#x27;,
+  format: &#x27;pdf&#x27;,
+  outPath: &#x27;exports/deck.pdf&#x27;
+});
+</code></pre>
+      </div>
+      
+    </main>
+  </body>
+</html>
