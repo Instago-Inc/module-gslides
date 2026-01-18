@@ -1,6 +1,6 @@
 # module/gslides - V8 module
 
-Create, copy, and export Google Slides decks from your workflows with a small, focused helper. It keeps the surface area minimal so you can plug it into automations without a lot of setup.
+Create and manage Google Slides decks as part of your workflows without a heavy integration layer. This module focuses on the common actions you need so you can keep your flow logic clean and simple.
 
 Learn more about Instago at https://instago.ai.
 
@@ -14,7 +14,6 @@ Learn more about Instago at https://instago.ai.
 
 ### Usage
 ```js
-const gauth = require('gauth@latest');
 const gslides = require('gslides@latest');
 ```
 

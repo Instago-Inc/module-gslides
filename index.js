@@ -1,4 +1,4 @@
-// Google Slides helper using gauth@1.0.0 and Slides API.
+// Google Slides helper using gauth@latest and Slides API.
 //
 // API (selected):
 // - info({ presentationId, scope? })
@@ -7,10 +7,10 @@
 // - exportSlides({ presentationId, format, outPath, driveScope? })
 
 (function() {
-  const httpx = require('http@1.0.0');
-  const auth = require('auth@1.0.0');
-  const gauth = require('gauth@1.0.0');
-  const b64 = require('b64@1.0.0');
+  const httpx = require('http@latest');
+  const auth = require('auth@latest');
+  const gauth = require('gauth@latest');
+  const b64 = require('b64@latest');
 
   const SLIDES_BASE = 'https://slides.googleapis.com/v1';
   const DRIVE_BASE = 'https://www.googleapis.com/drive/v3';
